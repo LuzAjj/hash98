@@ -1,0 +1,15 @@
+{
+  "name": "h98hash-cli",
+  "version": "2.0.0",
+  "description": "CLI EVM PoW Inscription Miner untuk H98Hash",
+  "main": "miner.js",
+  "scripts": {
+    "start":  "node miner.js",
+    "loop":   "node miner.js --loop",
+    "once":   "node miner.js --once"
+  },
+  "dependencies": {
+    "dotenv":  "^16.4.5",
+    "ethers":  "^6.13.0"
+  }
+}
